@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/452f651b-8b50-4e0a-b9dc-d3936d615b92>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ceb76522-88f4-41fc-b85e-3ec1c098ee34
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ceb76522-88f4-41fc-b85e-3ec1c098ee34
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ce480497-374e-4693-93e8-61fb40f82145
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ce480497-374e-4693-93e8-61fb40f82145>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 24ddc4e6-6b04-4ba1-af50-4c746ad9e746
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cardMaterial: false
+    edgeMaterial: false
+    fillMaterial: false
+    panelHost: false
+    successTrack: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - fillMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      edgeMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      panelHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cardMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      successTrack: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.Material fillMaterial
+    - // @input Asset.Material edgeMaterial
+    - // @input SceneObject panelHost
+    - // @input Asset.Material cardMaterial
+    - // @input Asset.AudioTrackAsset successTrack

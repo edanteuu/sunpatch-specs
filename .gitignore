@@ -1,0 +1,14 @@
+# Lens Studio generated and local files
+Cache/
+Support/
+Workspaces/
+PluginsUserPreferences/
+Plugins/
+*.lock
+*.lspkg.lock
+ls-live-instance.json
+leaf_plugin_settings.json
+.env
+.env.*
+*.pem
+*.key

@@ -1,0 +1,83 @@
+- !<AssetImportMetadata/1fa256ba-7364-4a5a-998a-958f220cd1aa>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> d658f79a-bc1f-41b6-8df0-40a7c870de3c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> d658f79a-bc1f-41b6-8df0-40a7c870de3c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> b8bc869d-5c33-4fda-a690-d7cb970b6609
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/b8bc869d-5c33-4fda-a690-d7cb970b6609>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 23c7d91e-458b-4095-9957-13b90ac64c84
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cardHost: false
+    cardMaterial: false
+    cardTextHost: false
+    chimeTrack: false
+    displayName: false
+    foliageHost: false
+    inBandMaterial: false
+    leafMaterial: false
+    outOfBandMaterial: false
+    pinchTarget: false
+    potMaterial: false
+    potVisualHost: false
+    slice2Controller: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - displayName: ""
+      potVisualHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      foliageHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      pinchTarget: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cardHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cardTextHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      potMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      leafMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      cardMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      inBandMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      outOfBandMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      chimeTrack: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      slice2Controller: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input string displayName
+    - // @input SceneObject potVisualHost
+    - // @input SceneObject foliageHost
+    - // @input SceneObject pinchTarget
+    - // @input SceneObject cardHost
+    - // @input SceneObject cardTextHost
+    - // @input Asset.Material potMaterial
+    - // @input Asset.Material leafMaterial
+    - // @input Asset.Material cardMaterial
+    - // @input Asset.Material inBandMaterial
+    - // @input Asset.Material outOfBandMaterial
+    - // @input Asset.AudioTrackAsset chimeTrack
+    - // @input AssignableType_1 slice2Controller

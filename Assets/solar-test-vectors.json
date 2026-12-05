@@ -1,0 +1,159 @@
+{
+  "scene_cm": {
+    "bed_w_east": 300,
+    "bed_d_south": 200,
+    "south_fence_h": 150,
+    "west_fence_h": 120,
+    "tree_canopy_h": 250,
+    "tree_canopy_r": 90,
+    "south_fence": "z=200, x 0..300",
+    "west_fence": "x=0, z 0..200",
+    "tree": "x=280 z=180 (SE corner)"
+  },
+  "start_positions_cm": {
+    "cabai": [
+      150,
+      185
+    ],
+    "mint": [
+      250,
+      20
+    ],
+    "selada": [
+      290,
+      20
+    ]
+  },
+  "solution_positions_cm": {
+    "cabai": [
+      250,
+      20
+    ],
+    "mint": [
+      20,
+      60
+    ],
+    "selada": [
+      100,
+      140
+    ]
+  },
+  "demo_defaults": {
+    "latitude": -6.9175,
+    "place": "Bandung, Indonesia",
+    "day_of_year": 355,
+    "date_label": "21 Dec"
+  },
+  "sun_vectors_bandung_dec21": [
+    {
+      "solar_time": "07:00",
+      "elevation_deg": 16.48,
+      "azimuth_deg": 112.46,
+      "fence_shadow_cm": 405.7,
+      "tree_shadow_cm": 845.2
+    },
+    {
+      "solar_time": "08:00",
+      "elevation_deg": 30.22,
+      "azimuth_deg": 113.14,
+      "fence_shadow_cm": 206.0,
+      "tree_shadow_cm": 429.2
+    },
+    {
+      "solar_time": "09:00",
+      "elevation_deg": 43.78,
+      "azimuth_deg": 116.02,
+      "fence_shadow_cm": 125.2,
+      "tree_shadow_cm": 260.8
+    },
+    {
+      "solar_time": "10:00",
+      "elevation_deg": 56.79,
+      "azimuth_deg": 123.11,
+      "fence_shadow_cm": 78.6,
+      "tree_shadow_cm": 163.6
+    },
+    {
+      "solar_time": "11:00",
+      "elevation_deg": 68.08,
+      "azimuth_deg": 140.51,
+      "fence_shadow_cm": 48.3,
+      "tree_shadow_cm": 100.6
+    },
+    {
+      "solar_time": "12:00",
+      "elevation_deg": 73.48,
+      "azimuth_deg": 180.0,
+      "fence_shadow_cm": 35.6,
+      "tree_shadow_cm": 74.2
+    },
+    {
+      "solar_time": "13:00",
+      "elevation_deg": 68.08,
+      "azimuth_deg": 219.49,
+      "fence_shadow_cm": 48.3,
+      "tree_shadow_cm": 100.6
+    },
+    {
+      "solar_time": "14:00",
+      "elevation_deg": 56.79,
+      "azimuth_deg": 236.89,
+      "fence_shadow_cm": 78.6,
+      "tree_shadow_cm": 163.6
+    },
+    {
+      "solar_time": "15:00",
+      "elevation_deg": 43.78,
+      "azimuth_deg": 243.98,
+      "fence_shadow_cm": 125.2,
+      "tree_shadow_cm": 260.8
+    },
+    {
+      "solar_time": "16:00",
+      "elevation_deg": 30.22,
+      "azimuth_deg": 246.86,
+      "fence_shadow_cm": 206.0,
+      "tree_shadow_cm": 429.2
+    },
+    {
+      "solar_time": "17:00",
+      "elevation_deg": 16.48,
+      "azimuth_deg": 247.54,
+      "fence_shadow_cm": 405.7,
+      "tree_shadow_cm": 845.2
+    }
+  ],
+  "spot_sun_hours": {
+    "chili_spot_ne_open_250_20": 9.75,
+    "mint_spot_west_mid_20_60": 5.75,
+    "lettuce_spot_south_band_100_140": 4.25,
+    "trap_south_strip_150_185": 0.0,
+    "center_150_100": 7.75
+  },
+  "plants": [
+    {
+      "id": "cabai",
+      "name_en": "Chili",
+      "name_id": "Cabai",
+      "sun_min_h": 6.0,
+      "sun_max_h": 12.0,
+      "note": "Full sun; fruiting needs 6+ direct hours."
+    },
+    {
+      "id": "mint",
+      "name_en": "Mint",
+      "name_id": "Mint",
+      "sun_min_h": 3.5,
+      "sun_max_h": 6.0,
+      "note": "Partial shade keeps leaves tender."
+    },
+    {
+      "id": "selada",
+      "name_en": "Lettuce",
+      "name_id": "Selada",
+      "sun_min_h": 2.5,
+      "sun_max_h": 4.5,
+      "note": "Shade-tolerant; bolts in harsh afternoon sun."
+    }
+  ]
+}
